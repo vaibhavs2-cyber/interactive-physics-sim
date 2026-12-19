@@ -3,7 +3,7 @@
 An open-source, interactive web application featuring four distinct physics simulation modules. I have built this application using vanilla JavaScript and the HTML5 Canvas API. This tool removes setup friction, allowing us to manipulate physical variables in real-time.
 
 ## 🚀 Live Deployment
-** https://interactive-physics-sim.vercel.app/ **
+**https://interactive-physics-sim.vercel.app/**
 
 ## ✨ Features
 * **Zero-Installation:** It runs directly in any modern web browser.
@@ -40,5 +40,5 @@ Visualizes wave optics and the superposition of expanding wavefronts.
 * **Build Tool:** Vite
 
 ## 📸 Screenshots
-![alt text](<project-screenshot 2.png>)
-![alt text](<project-screenshot 1.png>)
+![Physics simulator screenshot](<project-screenshot 2.png>)
+![Physics simulator screenshot](<project-screenshot 1.png>)
